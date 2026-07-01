@@ -1,0 +1,8 @@
+# SAMPLE LOG — illustrates expected format only.
+# This is NOT a real Binance Testnet execution. Run cli.py with your own
+# testnet API keys to generate the real logs/trading_bot.log entries.
+
+2026-07-01 10:15:32 | INFO     | trading_bot.orders | Placing order: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.01
+2026-07-01 10:15:32 | INFO     | trading_bot.client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1751360132123, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-01 10:15:32 | INFO     | trading_bot.client | RESPONSE POST https://testnet.binancefuture.com/fapi/v1/order | http_status=200 body={'orderId': 3286123456, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.01', 'executedQty': '0.01', 'avgPrice': '61234.50'}
+2026-07-01 10:15:32 | INFO     | trading_bot.orders | Order placed successfully: orderId=3286123456 status=FILLED
